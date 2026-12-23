@@ -11,4 +11,4 @@ Building new ventures, mostly behind private repos.
 
 ![Most used languages](top-langs.svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-josephagus-0A66C2)](https://www.linkedin.com/in/josephagus/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-josephagus-0A66C2)](https://www.linkedin.com/in/josephagus/) [![Email](https://img.shields.io/badge/Email-joseph.agus%40outlook.com-0078D4)](mailto:joseph.agus@outlook.com)
